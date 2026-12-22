@@ -1,0 +1,13 @@
+id,phase,task,priority,status,acceptance
+MAC-001,0,Confirm scope and exclusions,Critical,Draft,Owner approval recorded
+MAC-002,0,Maintain sitemap and user journeys,High,Draft,19 routes mapped
+MAC-003,0,Maintain project and content registers,High,In Progress,Docs tracked in repository
+MAC-004,1,Create source scaffold,Critical,Completed,App files generated
+MAC-005,1,Install dependencies,Critical,Blocked,Successful npm install
+MAC-006,1,Run local server,Critical,Blocked,Homepage loads
+MAC-007,1,Verify lint typecheck build,Critical,Blocked,All checks pass
+MAC-008,1,Initialise Git and commit,High,Not Started,First commit created
+MAC-009,1,Create GitHub remote,High,Blocked,Remote push succeeds
+MAC-010,1,Set up CI checks,High,Not Started,PR validation runs
+MAC-011,2,Implement tokens and shared layout,High,Not Started,Responsive UI matches approved baseline
+MAC-012,4,Create synthetic media/content,High,Not Started,All sample items labelled

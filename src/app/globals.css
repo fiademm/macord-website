@@ -1,0 +1,5 @@
+@import "tailwindcss";
+:root { --navy:#193456; --gold:#e9b842; --ivory:#faf8f3; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--ivory); color:var(--navy); font-family:Arial, sans-serif; }
+a:focus-visible,button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }

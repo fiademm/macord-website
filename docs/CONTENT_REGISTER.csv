@@ -1,0 +1,9 @@
+id,page,type,title,locale,status,source,asset_path,owner,notes
+CNT-001,home,copy,Hero headline,en,conceptual,proposed copy,,Project team,Not an official tagline
+CNT-002,home,copy,Hero headline,fr,conceptual,translated concept,,Project team,French review required
+CNT-003,academics,programme,Cambridge levels,en,pending_verification,supplied admissions artwork,,Project team,Confirm programme delivery
+CNT-004,academics,programme,French levels,fr,pending_verification,supplied admissions artwork,,Project team,Confirm programme delivery
+CNT-005,student-life,image,Concept classroom,en,demo,AI-generated concept,,Project team,Must not imply actual campus
+CNT-006,about,accreditation,Accreditation placeholder,en,demo,none,,Project team,Do not show real accreditation logo
+CNT-007,news,event,Innovation Discovery Day,en,demo,fictional,,Project team,Not a real event
+CNT-008,contact,map,General area,en,pending_verification,third-party listing,,Project team,Exact campus pin unverified
